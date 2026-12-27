@@ -4,6 +4,8 @@
 
 [下载 3.0 安装包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0.zip)　·　[65 套风格图录](https://mokeaigc.github.io/MOKE-WorldForge/styles/)　·　[世界观展示](https://mokeaigc.github.io/MOKE-WorldForge/)　·　[四张设定图与提示词](https://mokeaigc.github.io/MOKE-WorldForge/studies.html)　·　[核心规则](moke-original-skill-3-0/SKILL.md)　·　[发布记录](https://github.com/MOKEAIGC/MOKE-WorldForge/releases)
 
+**《渡口来信》**　[下载离线图录（ZIP，约 110 MB）](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-WorldForge-65-Styles.zip)，包含 65 张 PNG 原图、中文创作说明和英文生成提示词。
+
 > 仙人用缩地术省下百里路，忘川就宽出百里水。住在江上的人，怎么回家？
 
 [![山河有白 · 一人一江。点击进入交互世界观](docs/images/animation/01.jpeg)](https://mokeaigc.github.io/MOKE-WorldForge/)
@@ -282,4 +284,5 @@ python3 moke-original-skill-3-0/scripts/build_page.py docs/studies.json studies-
 | [参考资料](moke-original-skill-3-0/references) · [风格卡](moke-original-skill-3-0/references/styles) | 查阅各类设计方法和视觉选项 |
 | [示例网站](docs) · [图片目录](docs/images) | 查看网页、22 张世界观与设定原图及九景预览 |
 | [风格图录](STYLES.md) · [65 张原图](docs/styles/full) | 查看每个编号对应的示例、生成词和风格卡 |
+| [65 套风格离线包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-WorldForge-65-Styles.zip) | 完整解压后打开 `index.html` 浏览和对照，或打开 `提示词.md` 查阅全部生成词与参数 |
 | [V25.1 安装包](MOKEAIGC-V25-skill.zip) · [V25 案例](V25.md) · [V9 文档](MOKEAIGC-work%20V09%20.md) | 保留旧版本与历史示例 |

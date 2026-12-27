@@ -2,6 +2,8 @@
 
 **[打开交互图录](https://mokeaigc.github.io/MOKE-WorldForge/styles/)**　·　[返回项目首页](README.md)　·　[Skill 视觉索引](moke-original-skill-3-0/references/style-index.md)
 
+**[下载离线图录（ZIP，约 110 MB）](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-WorldForge-65-Styles.zip)**　完整解压后打开 `index.html`，即可离线搜索、对照和查看原图。全部生成词与参数收录在 `提示词.md` 中。
+
 信使、渡口与一抹朱红贯穿这组独立生成的画面。可以对比相同母题下的材料、光线和造型。场景、人物和取景随风格变化。点开图片即可查看中文创作说明和可复制的英文提示词。
 
 Midjourney V9 · 16:9 · 风格化 85 · 1456 × 816 PNG。39 和 49 分别采用《诡秘之主》动画和《吉巴罗》作为本次视觉参考，使用原创场景，保留两个编号的可选入口。
