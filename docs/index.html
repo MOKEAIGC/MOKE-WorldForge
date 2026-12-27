@@ -3,7 +3,7 @@
 <meta name="description" content="仙人借一步，江上多一程。《山河有白》以二维动画和水彩写意呈现同一片江湖。浏览九景、地图、故事与中英提示词。">
 <meta property="og:title" content="山河有白 · MOKE ORIGINAL SKILL / 3.0">
 <meta property="og:description" content="九个场景，两种画风。谁用缩地术省了百里路，忘川就宽出百里水。">
-<meta property="og:image" content="https://mokeaigc.github.io/MOKEAIGC-work-V25/images/animation/01.jpeg">
+<meta property="og:image" content="https://mokeaigc.github.io/MOKE-WorldForge/images/animation/01.jpeg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{--paper:#f3f1e9;--ink:#192d36;--red:#aa3727;--dim:#52636a;--rule:#23384230;--serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",serif;--kai:"Kaiti SC","STKaiti","KaiTi",var(--serif);--sans:"PingFang SC","Microsoft YaHei",sans-serif;--g:max(5vw,(100vw - 1440px)/2)}
@@ -102,6 +102,7 @@ dialog.withPrompt .tools,dialog.withPrompt .caption{grid-column:1/-1}
 @media(max-width:480px){dialog.withPrompt[open]{padding-top:6px}.tools .theme{font-size:12px}.tools h3{padding-right:38px}.tools #download{font-size:12px}.tools #exit{padding:0}.tools{gap:8px}}
 footer{flex-wrap:wrap;gap:20px}footer .projectLink{font:600 12px var(--code);letter-spacing:.07em;color:#f4f2ea;border-bottom:1px solid #b62522;padding:6px 0}footer .projectLink:hover{color:#ff6359}
 @media(max-width:650px){footer .projectLink{order:3;width:fit-content}footer{row-gap:12px}}
+ .studyLink{padding:0 var(--g) clamp(55px,7vw,110px);background:#0b0a0a}.studyLink a{display:grid;grid-template-columns:1fr 1fr;align-items:center;border:1px solid #ffffff24;background:#101010;color:#f4f2ea}.studyLink a:hover{border-color:#b62522}.studyLink div{padding:clamp(24px,4vw,64px)}.studyLink small,.studyLink span{font:600 13px var(--code);letter-spacing:.13em;color:#ee4943}.studyLink span{font-size:.68em}.studyLink h2{margin:14px 0;font-size:clamp(28px,3.3vw,64px)}.studyLink p{color:#bcb7b2;font-size:16px}.studyLink img{display:block;width:100%;height:auto}@media(max-width:760px){.studyLink a{grid-template-columns:1fr}}
 </style>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -199,6 +200,7 @@ footer{flex-wrap:wrap;gap:20px}footer .projectLink{font:600 12px var(--code);let
 <section class="part" id="gallery"><div class="bookHead"><div><div class="number">04 / 九景图录　GALLERY</div><h2>江湖九景</h2></div><div class="switch" aria-label="图录画风"><button data-style="0" class="on">二维动画</button><button data-style="1">水彩写意</button></div></div>
 <p class="hint">点开任一景，查看中英提示词与参数，切换画风或保存原图。</p>
 <div class="gallery"></div></section>
+<aside class="studyLink"><a href="studies.html"><div><small>DESIGN STUDIES　 /　 04</small><h2>山河拾遗 <span>↗</span></h2><p>从半山城的吊粮站到测绘师的绳轮，翻阅四张设定图与中英提示词。</p></div><img loading="lazy" src="images/studies/egret.jpeg" alt="寻岸鹭形态与动作设定"></a></aside>
 <section class="part" id="story"><div class="storyBody"><div class="number">05 / 故事序章　PROLOGUE</div><h2>送你回故乡</h2>
 <p>少年在忘川上捞起一名白衣女子。她忘了自己的名字，怀里只护着一柄锈剑和一张三百年前的江南舆图。</p>
 <p>她指着图上的一棵松树，说家就在那里。少年认得那处渡口。船舱里，曾祖父留下的旧账簿上还记着这趟船钱。</p>
@@ -209,7 +211,7 @@ footer{flex-wrap:wrap;gap:20px}footer .projectLink{font:600 12px var(--code);let
 <p>白雾里，一棵古松从水面升起。树下露出半扇木门。</p>
 <p>门上那道剑痕，和她怀里的剑一样宽。</p></div>
 <figure class="end"><img loading="lazy" decoding="async" data-scene="0" alt="江上孤舟，往故乡去"></figure></section>
-</main><footer><div class="footBrand"><a href="#home" class="brand" aria-label="山河有白，回到卷首">MOKE AIGC</a><small>THE UNPAINTED RIVER　 /　山河有白</small></div><a class="projectLink" href="https://github.com/MOKEAIGC/MOKEAIGC-work-V25">MOKE ORIGINAL SKILL / 3.0 ↗</a><a href="#home">回到卷首　↑</a></footer>
+</main><footer><div class="footBrand"><a href="#home" class="brand" aria-label="山河有白，回到卷首">MOKE AIGC</a><small>THE UNPAINTED RIVER　 /　山河有白</small></div><a class="projectLink" href="https://github.com/MOKEAIGC/MOKE-WorldForge">MOKE ORIGINAL SKILL / 3.0 ↗</a><a href="#home">回到卷首　↑</a></footer>
 <dialog aria-labelledby="lightTitle"><div class="tools"><h3 id="lightTitle"></h3><button class="theme"><svg viewBox="0 0 24 24"><use href="#paint"/></svg><span>切换水彩</span></button><button id="showPrompt" aria-controls="promptPanel" aria-expanded="false">提示词</button><a id="download" download>保存原图</a><button class="round" id="exit" aria-label="关闭">✕</button></div>
 <img id="light" alt=""><aside id="promptPanel" hidden aria-label="画面提示词">
 <div class="label">MOKE　/　PROMPT</div><h4 id="promptName"></h4><div id="promptSource"></div>

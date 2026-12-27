@@ -1,0 +1,78 @@
+{
+  "title": "山河拾遗",
+  "english": "WORLD FORGE  /  DESIGN STUDIES",
+  "tagline": "忘川又宽了一里。谁来量这段水路？",
+  "galleryTitle": "江上四记",
+  "galleryLabel": "设定图录",
+  "scenes": [
+    {
+      "title": "半山城吊粮站",
+      "note": "从崖边向里看，吊篮、挑梁、卷筒和卸货平台排成一条送粮的路。",
+      "versions": [
+        {
+          "file": "images/studies/station.jpeg",
+          "prompt": {
+            "en": "Cliffside grain lift station in an ancient Chinese mountain village. Architectural cutaway illustration of a single timber gatehouse with dark curved tiles cantilevered over a sheer cliff. A large wooden winding drum under the exposed roof beams, a braided rope descends from the projecting beam to a suspended wicker cargo basket full of rice sacks. Tiny dock workers for scale, a cloud sea beneath. Axonometric view, elegant fine ink and muted mineral pigments on warm ivory, animated feature production design",
+            "zh": "古代中国山村的崖边吊粮站。单座木构门楼挑出绝壁，深色弧瓦屋顶，建筑剖视插图。外露屋梁下安置大型木卷筒，编绳自挑梁垂下，吊着装满米袋的柳条筐。小小的搬运工标示尺度，脚下云海。轴测视角，暖象牙纸面，细墨线与低饱和矿物色，动画长片场景设计。",
+            "params": "--ar 16:9 --s 80 --no lettering, labels, watermark",
+            "source": "Midjourney · 英文提交词 / 中文译文"
+          }
+        }
+      ]
+    },
+    {
+      "title": "寻岸鹭",
+      "note": "觅食时，鸟喙先探入水里。画面右侧的两个动作帮助判断长颈怎样收起、翅膀怎样展开。",
+      "versions": [
+        {
+          "file": "images/studies/egret.jpeg",
+          "prompt": {
+            "en": "Shorefinder egret, a natural history plate for a hand drawn wuxia animation. A large graceful white wading bird with an ink black bill, two vermilion stilt legs, and a pair of exceptionally long ribbonlike black crest feathers. Full body profile with folded wings to the left, smaller studies of the same bird bending its neck to probe the water and spreading its wings at right. A few pale ripples. Fine tapered ink drawing, restrained mineral color on warm ivory, generous negative space, exquisite anatomical detail",
+            "zh": "寻岸鹭，手绘武侠动画的博物图版。优雅的大型白色涉禽，墨黑喙、两条朱红长腿、一对如丝带般修长的黑色冠羽。左侧为收翅全身侧视，右侧小图分别表现同一只鸟曲颈探水与展翅。水纹浅淡，墨线由粗入细，暖象牙纸上薄施矿物色，大片留白，细致表现解剖结构。",
+            "params": "--ar 16:9 --s 80 --no typography, letters, labels, watermark",
+            "source": "Midjourney · 英文提交词 / 中文译文"
+          }
+        }
+      ]
+    },
+    {
+      "title": "听雨楼测绘师",
+      "note": "白天放绳量岸，入夜收图归楼。左边看短披肩与长衣的层次，右边看竹图筒怎样斜挂。",
+      "versions": [
+        {
+          "file": "images/studies/cartographer.jpeg",
+          "prompt": {
+            "en": "Rain guild cartographer costume design sheet for a hand drawn Chinese wuxia animation. Full length front and rear views of the same adult female river surveyor with a high coiled bun, a short slate blue rain cape over a pale ankle length split robe, charcoal leggings, woven boots, a vermilion measuring cord and a slim cylindrical bamboo map case worn crossbody. Precise garment folds, fine ink outlines, flat mineral color on warm ivory, uncluttered atelier drawing",
+            "zh": "听雨楼测绘师，手绘中国武侠动画服装设定图。同一位成年女性河道测绘师的正背全身视图，盘高髻，灰蓝短雨披罩在及踝浅色开衩长衣外，炭灰绑腿、编织靴、朱红量绳，斜背细长圆柱竹图筒。衣褶准确，细墨勾线，暖象牙纸面平涂矿物色，简洁的服装工作室手稿。",
+            "params": "--ar 16:9 --s 80 --no typography, letters, labels, watermark",
+            "source": "Midjourney · 英文提交词 / 中文译文"
+          }
+        }
+      ]
+    },
+    {
+      "title": "量江绳轮",
+      "note": "朱绳从暗色木架里引出，末端缀一枚铜坠。旁边单独画出摇把和绳结，便于继续推敲装配。",
+      "versions": [
+        {
+          "file": "images/studies/reel.jpeg",
+          "prompt": {
+            "en": "River surveyor hand reel, isolated prop design for a Chinese wuxia animation. One large three quarter view of a small portable round wooden winch wound with vermilion measuring cord, patinated brass fittings, turned wooden crank, tied bronze plummet, dark lacquered frame with worn edges. Smaller details of crank and rope knot below. Refined industrial design sketch in fine black ink and mineral gouache, sparse warm ivory background, precise tactile surfaces",
+            "zh": "河道测绘师手摇绳轮，中国武侠动画独立道具设定。主图为小型便携圆木绞盘的四分之三视角，缠绕朱红量绳，做旧黄铜配件、车制木摇把、绳端系铜坠，深漆木架边角磨损。下方小图画摇把与绳结。精细工业设计草图，细黑墨线与矿物水粉，暖象牙色背景留白，清楚表现表面质感。",
+            "params": "--ar 16:9 --s 80 --no lettering, labels, watermark",
+            "source": "Midjourney · 英文提交词 / 中文译文"
+          }
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "雨后的新岸",
+    "label": "测绘手记",
+    "paragraphs": [
+      "听雨楼的测绘师从半山城搭运粮的吊篮下山。旧图上的渡口已经没入水中，只有一只白鹭站在齐膝深的江面上。",
+      "她把铜坠放到白鹭脚边。绳轮才转过半圈，铜坠就碰到了石头。",
+      "她在图上添了一笔。水下三尺，还有一级旧台阶。"
+    ]
+  }
+}
