@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<title>渡口来信 · 65 套风格参考 | MOKE-WorldForge</title>
+<meta name="description" content="从电影写实到水墨、三维和实验动画。65 张 Midjourney 原图，支持按编号检索、并排对照与复制生成提示词。">
+<meta property="og:image" content="https://mokeaigc.github.io/MOKE-WorldForge/styles/full/39.png">
+<link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="atlas.js"></script>
+</head>
+<body id="top">
+<header><a class="brand" href="../">MOKE AIGC</a><nav><a href="../">山河有白</a><a href="../studies.html">山河拾遗</a><a href="https://github.com/MOKEAIGC/MOKE-WorldForge">GitHub ↗</a></nav></header>
+<main>
+<section class="intro">
+<div><div class="eyebrow">WORLD FORGE　/　STYLE ATLAS</div><h1>渡口来信<sup>65</sup></h1></div>
+<div class="lead"><h2>一封信，六十五种抵达的方式。</h2><p>从电影写实到纸上水墨，沿着渡口与一抹朱红，观察光线、材质与画法。点图查看生成词，选两张图并排对照。</p></div>
+</section>
+<div class="bar"><div id="filters" aria-label="媒介筛选"></div>
+<label class="search"><svg viewBox="0 0 24 24" width="18" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="search" aria-label="按编号、名称或关键词搜索" placeholder="编号、名称、关键词"></label>
+</div>
+<div class="meta"><span id="count" aria-live="polite"></span><span>Midjourney V9　 /　 1456 × 816</span></div>
+<div id="grid"></div>
+<div id="empty" hidden>没有匹配的画面。<button id="reset">清除筛选</button></div>
+</main>
+<aside id="tray" hidden><span id="picked"></span><button id="clear">清空</button><button class="primary" id="compare" disabled>并排对照</button></aside>
+<footer><span>MOKE ORIGINAL SKILL　/　3.0</span><a href="#top">回到顶部 ↑</a></footer>
+<dialog aria-label="风格参考"><div class="toolbar"><b id="dialogTitle"></b><div><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button><button id="close" aria-label="关闭">×</button></div></div><div id="content"></div></dialog>
+<template id="panel">
+<article>
+<a class="art" target="_blank" rel="noopener"><img></a>
+<div class="detail"><div class="eyebrow"></div><h2></h2><p class="zh"></p>
+<div class="prompt"><h3>英文生成词</h3><p lang="en"></p><code></code></div>
+<div class="actions"><button class="primary copy">复制提示词与参数</button><a class="download">下载原图 ↓</a><a class="guide">风格卡 ↗</a></div><small role="status"></small></div>
+</article>
+</template>
+</body>
+</html>

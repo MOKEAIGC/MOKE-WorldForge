@@ -2,7 +2,7 @@
 
 **MOKE ORIGINAL SKILL / 3.0　·　概念设计与视觉开发**
 
-[下载 3.0 安装包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0.zip)　·　[世界观展示](https://mokeaigc.github.io/MOKE-WorldForge/)　·　[四张设定图与提示词](https://mokeaigc.github.io/MOKE-WorldForge/studies.html)　·　[核心规则](moke-original-skill-3-0/SKILL.md)　·　[发布记录](https://github.com/MOKEAIGC/MOKE-WorldForge/releases)
+[下载 3.0 安装包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0.zip)　·　[65 套风格图录](https://mokeaigc.github.io/MOKE-WorldForge/styles/)　·　[世界观展示](https://mokeaigc.github.io/MOKE-WorldForge/)　·　[四张设定图与提示词](https://mokeaigc.github.io/MOKE-WorldForge/studies.html)　·　[核心规则](moke-original-skill-3-0/SKILL.md)　·　[发布记录](https://github.com/MOKEAIGC/MOKE-WorldForge/releases)
 
 > 仙人用缩地术省下百里路，忘川就宽出百里水。住在江上的人，怎么回家？
 
@@ -166,6 +166,18 @@ $moke-original-skill-3-0
 
 ## 风格库、参考图与迭代
 
+**[按图选风格](STYLES.md)**　·　**[在线检索、双图对照与提示词](https://mokeaigc.github.io/MOKE-WorldForge/styles/)**
+
+《渡口来信》由 Midjourney 生成。沿着信使、渡口与一抹朱红的线索，比较 65 张画面里的媒介、构图和光线。每个编号从四张候选中选出一张，保留 1456 × 816 原图。点选下方任一画面可查看提示词。
+
+| 04 · 武侠写实 | 24 · 厚涂三维 | 35 · 水墨动画 |
+| --- | --- | --- |
+| [![04 武侠写实](docs/styles/thumb/04.webp)](https://mokeaigc.github.io/MOKE-WorldForge/styles/#04) | [![24 手绘厚涂融合3D（双城之战参考）](docs/styles/thumb/24.webp)](https://mokeaigc.github.io/MOKE-WorldForge/styles/#24) | [![35 上美水墨动画](docs/styles/thumb/35.webp)](https://mokeaigc.github.io/MOKE-WorldForge/styles/#35) |
+| **39 ·《诡秘之主》参考** | **49 ·《吉巴罗》参考** | **53 · 汽车广告** |
+| [![39 国漫 2D ·《诡秘之主》参考](docs/styles/thumb/39.webp)](https://mokeaigc.github.io/MOKE-WorldForge/styles/#39) | [![49 实验动画 ·《吉巴罗》参考](docs/styles/thumb/49.webp)](https://mokeaigc.github.io/MOKE-WorldForge/styles/#49) | [![53 高端汽车广告视觉](docs/styles/thumb/53.webp)](https://mokeaigc.github.io/MOKE-WorldForge/styles/#53) |
+
+39 和 49 是这次选定的参考方向，后续仍可换用其他作品或分集。图录里的场景与角色均为原创设想。
+
 [65 项视觉索引](moke-original-skill-3-0/references/style-index.md)含 63 个可直接选用的预设和两个作品参考入口。涵盖写实与题材视觉、三维与定格、二维动画与插画、时尚与商业视觉。可以按名称或编号选择，也可以自定义。
 
 | 你可以这样说 | 处理方式 |
@@ -268,5 +280,6 @@ python3 moke-original-skill-3-0/scripts/build_page.py docs/studies.json studies-
 | [3.0 安装包](MOKE-ORIGINAL-SKILL-3.0.zip) | 只安装 Skill 时选择这个文件 |
 | [核心指令](moke-original-skill-3-0/SKILL.md) · [客户端声明](moke-original-skill-3-0/agents/openai.yaml) | 查看任务选择、交付规则和可选连接 |
 | [参考资料](moke-original-skill-3-0/references) · [风格卡](moke-original-skill-3-0/references/styles) | 查阅各类设计方法和视觉选项 |
-| [示例网站](docs) · [图片目录](docs/images) | 查看网页、22 张示例原图与九景预览 |
+| [示例网站](docs) · [图片目录](docs/images) | 查看网页、22 张世界观与设定原图及九景预览 |
+| [风格图录](STYLES.md) · [65 张原图](docs/styles/full) | 查看每个编号对应的示例、生成词和风格卡 |
 | [V25.1 安装包](MOKEAIGC-V25-skill.zip) · [V25 案例](V25.md) · [V9 文档](MOKEAIGC-work%20V09%20.md) | 保留旧版本与历史示例 |
