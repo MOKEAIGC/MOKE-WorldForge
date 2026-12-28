@@ -337,7 +337,7 @@ function follow(){
  links.forEach(a=>{let on=a.hash==='#'+current.id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
 }
 addEventListener('scroll',follow,{passive:true});addEventListener('resize',follow)
-document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false);if(e.altKey||e.ctrlKey||e.metaKey)return;if(!['ArrowRight','ArrowLeft'].includes(e.key))return;let v=e.key==='ArrowRight'?1:-1;if(modal.open||scrollY<innerHeight/2)step(v);else if(document.activeElement.closest('#map'))showMap(loc+v)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false);if(e.altKey||e.ctrlKey||e.metaKey)return;if(!['ArrowRight','ArrowLeft'].includes(e.key))return;let v=e.key==='ArrowRight'?1:-1;if(document.activeElement.matches('select,textarea,input'))return;if(!modal.open&&document.activeElement.closest('#map'))showMap(place+v);else if(modal.open||scrollY<innerHeight/2)step(v)})
 for(let target of [$('#home'),$('#light')]){let pt;target.addEventListener('touchstart',e=>pt=e.touches[0],{passive:true});target.addEventListener('touchend',e=>{let p=e.changedTouches[0];if(pt&&Math.abs(p.clientX-pt.clientX)>65&&Math.abs(p.clientY-pt.clientY)<55)step(p.clientX<pt.clientX?1:-1)},{passive:true})}
 if(!document.fullscreenEnabled){$('.full').hidden=true}
 $('.full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('.full').hidden=true;}}

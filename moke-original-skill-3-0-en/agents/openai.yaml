@@ -1,0 +1,12 @@
+interface:
+  display_name: "MOKE ORIGINAL SKILL / 3.0 · English"
+  short_description: "Design worlds, visual assets, MJ prompts and offline galleries"
+  default_prompt: "Use $moke-original-skill-3-0-en to turn my brief or reference into a visual design that preserves established facts."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "moke"
+      description: "Find MOKEAIGC prompts and Skills, read templates and fill supported variables on request."
+      transport: "streamable_http"
+      url: "https://www.mokeaigc.ai/mcp"

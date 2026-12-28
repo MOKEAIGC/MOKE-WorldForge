@@ -1,8 +1,10 @@
 # MOKE-WorldForge
 
+**简体中文**　·　[English](README.en.md)
+
 **MOKE ORIGINAL SKILL / 3.0　·　概念设计与视觉开发**
 
-[下载 3.0 安装包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0.zip)　·　[65 套风格图录](https://mokeaigc.github.io/MOKE-WorldForge/styles/)　·　[世界观展示](https://mokeaigc.github.io/MOKE-WorldForge/)　·　[四张设定图与提示词](https://mokeaigc.github.io/MOKE-WorldForge/studies.html)　·　[核心规则](moke-original-skill-3-0/SKILL.md)　·　[发布记录](https://github.com/MOKEAIGC/MOKE-WorldForge/releases)
+[下载中文版](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0-ZH.zip)　·　[English edition](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0-EN.zip)　·　[65 套风格图录](https://mokeaigc.github.io/MOKE-WorldForge/styles/)　·　[世界观展示](https://mokeaigc.github.io/MOKE-WorldForge/)　·　[四张设定图与提示词](https://mokeaigc.github.io/MOKE-WorldForge/studies.html)　·　[核心规则](moke-original-skill-3-0/SKILL.md)　·　[发布记录](https://github.com/MOKEAIGC/MOKE-WorldForge/releases)
 
 **《渡口来信》**　[下载离线图录（ZIP，约 110 MB）](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-WorldForge-65-Styles.zip)，包含 65 张 PNG 原图、中文创作说明和英文生成提示词。
 
@@ -22,8 +24,10 @@ MOKE-WorldForge 收录了一套面向动画、电影、游戏和插画前期创�
 
 ## 安装与第一次使用
 
-1. 下载 [MOKE-ORIGINAL-SKILL-3.0.zip](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0.zip)，解压后将整个 `moke-original-skill-3-0` 目录放进支持 `SKILL.md` 的助手所用的技能目录。若助手支持导入技能包，也可以直接导入。
-2. 在助手中选择该 Skill。支持 `$` 调用的客户端可用下方示例。仓库名是 `MOKE-WorldForge`，技能调用名沿用 `moke-original-skill-3-0`。
+两版共用 A–H 设计方法和 01–65 风格编号。语言版本决定默认说明语言和内置网页的界面语言。提示词可以指定中文、英文或中英对照。已有图文和示例网站保留原有语言。
+
+1. 下载 [中文安装包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0-ZH.zip) 或 [英文安装包](https://github.com/MOKEAIGC/MOKE-WorldForge/releases/download/v3.0/MOKE-ORIGINAL-SKILL-3.0-EN.zip)，将解压得到的完整 Skill 文件夹放进支持 `SKILL.md` 的助手所用的技能目录。若助手支持导入技能包，也可以直接导入。
+2. 在助手中选择该 Skill。支持 `$` 调用的客户端可用下方示例。仓库名是 `MOKE-WorldForge`，中文版调用名为 `$moke-original-skill-3-0`，英文版为 `$moke-original-skill-3-0-en`。两版可同时安装。
 3. 说明已经确定的事实、想研究的变化和要收到的成果。任务明确时可以直接开工，无需先选模式或画风。
 
 ```text
@@ -279,7 +283,9 @@ python3 moke-original-skill-3-0/scripts/build_page.py docs/studies.json studies-
 
 | 文件 | 用途 |
 | --- | --- |
-| [3.0 安装包](MOKE-ORIGINAL-SKILL-3.0.zip) | 只安装 Skill 时选择这个文件 |
+| [3.0 中文版](MOKE-ORIGINAL-SKILL-3.0-ZH.zip) · [English edition](MOKE-ORIGINAL-SKILL-3.0-EN.zip) | 含设计规则、65 项风格参考与对应语言的离线网页模板 |
+| [英文使用说明](README.en.md) · [英文核心指令](moke-original-skill-3-0-en/SKILL.md) · [英文风格索引](moke-original-skill-3-0-en/references/style-index.md) | 查看英文示例、调用方法和编号 |
+| [原始 3.0 安装包](MOKE-ORIGINAL-SKILL-3.0.zip) | 保留原下载地址，旧版用户仍可用原调用名 |
 | [核心指令](moke-original-skill-3-0/SKILL.md) · [客户端声明](moke-original-skill-3-0/agents/openai.yaml) | 查看任务选择、交付规则和可选连接 |
 | [参考资料](moke-original-skill-3-0/references) · [风格卡](moke-original-skill-3-0/references/styles) | 查阅各类设计方法和视觉选项 |
 | [示例网站](docs) · [图片目录](docs/images) | 查看网页、22 张世界观与设定原图及九景预览 |
